@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "https://ai.studio/apps/drive/1cD3acNUVUAHojY9La3hloDagjS3Tbfa0",
+      "permanent": true
+    }
+  ]
+}
